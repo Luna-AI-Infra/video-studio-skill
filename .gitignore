@@ -1,0 +1,31 @@
+# Local production assets and outputs
+/private/
+/work/
+.video-studio.json
+*.timing.json
+*.webm
+/local/
+/projects/
+/renders/
+/output/
+/voices/
+/characters/
+/models/
+/.venv/
+*.mp4
+*.mov
+*.wav
+*.psd
+*.safetensors
+
+# Credentials and workstation settings
+.env
+.env.*
+*.pem
+*.key
+*.local.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/

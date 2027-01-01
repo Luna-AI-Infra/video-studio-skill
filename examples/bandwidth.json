@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "theme": "macos",
+  "title": "千兆宽带",
+  "scenes": [
+    {
+      "type": "cover",
+      "heading": "下载速度去哪了？",
+      "say": "拉了千兆宽带，下载怎么才一百多兆？",
+      "items": [
+        "1000 Mb/s"
+      ]
+    },
+    {
+      "type": "compare",
+      "heading": "看最后字母",
+      "say": "看最后这个字母。小写的，叫比特。大写的，叫字节。",
+      "items": [
+        "Mb",
+        "MB"
+      ],
+      "labels": [
+        "比特",
+        "字节"
+      ],
+      "switch": 0.69
+    },
+    {
+      "type": "build",
+      "heading": "比特与字节",
+      "say": "八个比特，才凑成一个字节。",
+      "items": [
+        "bit",
+        "Byte"
+      ],
+      "count": 8
+    },
+    {
+      "type": "steps",
+      "heading": "换算一下",
+      "say": "所以一千除以八，理论上每秒能下到一百二十五兆字节。",
+      "items": [
+        "1000 ÷ 8",
+        "125 MB/s"
+      ]
+    },
+    {
+      "type": "compare",
+      "heading": "速率相同",
+      "say": "下次测速，先看看，这个字母是大写还是小写。",
+      "items": [
+        "1000 Mb/s",
+        "125 MB/s"
+      ],
+      "labels": [
+        "宽带标称",
+        "理论下载"
+      ]
+    }
+  ]
+}
